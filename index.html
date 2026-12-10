@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Hitta landet - Europa</title>
+
+<link
+rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+/>
+
+<style>
+
+*{
+    box-sizing:border-box;
+}
+
+html,body{
+    margin:0;
+    padding:0;
+    height:100%;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    display:flex;
+    flex-direction:column;
+}
+
+#topbar{
+    background:#1f3b5b;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+#question{
+    font-size:28px;
+    font-weight:bold;
+    margin:10px 0;
+}
+
+#message{
+    min-height:30px;
+    font-size:20px;
+}
+
+#score{
+    margin-top:10px;
+}
+
+#map{
+    flex:1;
+    min-height:600px;
+}
+
+.correct{
+    color:#00ff99;
+}
+
+.wrong{
+    color:#ff6666;
+}
+
+.loading{
+    color:#ffd966;
+}
+
+</style>
+</head>
+<body>
+
+<div id="topbar">
+
+    <h1>🌍 Hitta landet!</h1>
+
+    <div id="question">
+        Laddar karta...
+    </div>
+
+    <div id="message" class="loading">
+        Hämtar Europa-kartan...
+    </div>
+
+    <div id="score">
+        ✅ Rätt:
+        <span id="correct">0</span>
+
+        |
+
+        ❌ Fel:
+        <span id="
